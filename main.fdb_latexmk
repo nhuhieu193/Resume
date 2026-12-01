@@ -1,7 +1,7 @@
 # Fdb version 4
-["pdflatex"] 1779765236.36023 "/home/adeline/Documents/Resume/main.tex" "main.pdf" "main" 1779765236.77312 0
+["pdflatex"] 1796134246.85876 "/home/adeline/Documents/Resume/main.tex" "main.pdf" "main" 1796134247.20016 0
   "/etc/texmf/web2c/texmf.cnf" 1779382614.98289 475 c0e671620eb5563b2130f56340a5fde8 ""
-  "/home/adeline/Documents/Resume/main.tex" 1779765236.11129 6147 1401f22020bf0ed108da7a3d439c51f7 ""
+  "/home/adeline/Documents/Resume/main.tex" 1796134246.29618 6083 b85fb073e27d47ebf272a1696d4ff2cc ""
   "/usr/share/texlive/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/jknappen/ec/tcrm1000.tfm" 1136768653 1536 e07581a4bb3136ece9eeb4c3ffab8233 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/jknappen/ec/tcrm1095.tfm" 1136768653 1536 02c06700a42be0f5a28664c7273f82e7 ""
@@ -79,9 +79,9 @@
   "/usr/share/texmf/web2c/texmf.cnf" 1769369718 41603 27f93b3067076450172040dcd57ca8b3 ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1779382877 5541477 3118940318599480888143717dd32d64 ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1779382947 3640725 179444ab4a449532ee9103d3122e5578 ""
-  "main.aux" 1779765236.73729 706 35da5a0b1b2e02df6b1e258e103c4781 "pdflatex"
-  "main.out" 1779765236.73729 516 56edd6b87766046a649194eac51c2dcb "pdflatex"
-  "main.tex" 1779765236.11129 6147 1401f22020bf0ed108da7a3d439c51f7 ""
+  "main.aux" 1796134247.17322 706 35da5a0b1b2e02df6b1e258e103c4781 "pdflatex"
+  "main.out" 1796134247.17322 516 56edd6b87766046a649194eac51c2dcb "pdflatex"
+  "main.tex" 1796134246.29618 6083 b85fb073e27d47ebf272a1696d4ff2cc ""
   (generated)
   "main.aux"
   "main.log"
